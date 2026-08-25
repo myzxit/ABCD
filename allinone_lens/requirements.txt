@@ -1,0 +1,12 @@
+# 필수
+PySide6>=6.6
+requests>=2.31
+
+# 엑셀 내보내기 (없으면 CSV로 자동 대체)
+openpyxl>=3.1
+
+# 썸네일 제작
+Pillow>=10.0
+
+# 자동 생성 자막까지 추출하려면 설치 (없으면 공개 자막만 추출)
+youtube-transcript-api>=0.6
